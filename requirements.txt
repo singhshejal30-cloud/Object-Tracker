@@ -1,8 +1,9 @@
 streamlit
 streamlit-webrtc
 ultralytics
-opencv-python-headless
+opencv-python-headless==4.10.0.84
+torch
 numpy
 pandas
-pillow
+Pillow
 av
